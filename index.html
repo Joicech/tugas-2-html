@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tugas Individu - Formulir</title>
+
+  <!-- CSS langsung di sini -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 400px;
+    }
+
+    fieldset {
+      border: 2px solid pink;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      padding: 15px;
+    }
+
+    legend {
+      font-weight: bold;
+      color: #4cafad;
+    }
+
+    table {
+      width: 100%;
+    }
+
+    td {
+      padding: 8px 5px;
+      vertical-align: top;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 6px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      outline: none;
+    }
+
+    input[type="text"]:focus,
+    input[type="password"]:focus,
+    textarea:focus,
+    select:focus {
+      border-color: #4CAF50;
+      box-shadow: 0 0 4px #4CAF50;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+      background: #4CAF50;
+      border: none;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-right: 5px;
+      font-weight: bold;
+    }
+
+    input[type="reset"] {
+      background: #f44336;
+    }
+
+    input[type="submit"]:hover {
+      background: #45a049;
+    }
+
+    input[type="reset"]:hover {
+      background: #e53935;
+    }
+  </style>
+</head>
+<body>
+
+  <form action="" method="post">
+
+    <!-- Bagian Akun -->
+    <fieldset>
+      <legend>Akun</legend>
+      <table>
+        <tr>
+          <td>Username</td>
+          <td><input type="text" name="username" placeholder="Masukkan username"></td>
+        </tr>
+        <tr>
+          <td>Password</td>
+          <td><input type="password" name="password" placeholder="Minimal 8 karakter"></td>
+        </tr>
+        <tr>
+          <td>Konfirmasi Password</td>
+          <td><input type="password" name="konfirmasi_password"></td>
+        </tr>
+      </table>
+    </fieldset>
+
+    <!-- Bagian Data -->
+    <fieldset>
+      <legend>Data</legend>
+      <table>
+        <tr>
+          <td>Nama</td>
+          <td><input type="text" name="nama" placeholder="Nama lengkap"></td>
+        </tr>
+        <tr>
+          <td>Jenis Kelamin</td>
+          <td>
+            <input type="radio" name="jk" value="pria"> Pria
+            <input type="radio" name="jk" value="wanita"> Wanita
+          </td>
+        </tr>
+        <tr>
+          <td>Alamat</td>
+          <td><textarea name="alamat" rows="3" placeholder="Masukkan alamat lengkap"></textarea></td>
+        </tr>
+        <tr>
+          <td>Program Studi</td>
+          <td>
+            <select name="prodi">
+              <option value="">-- Pilih Prodi --</option>
+              <option value="TI">Teknologi Informasi</option>
+              <option value="SI">Sistem Informasi</option>
+              <option value="TI">Teknik Informatika</option>
+              <option value="ILKOM">Ilmu Komputer</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Informasi Yang Disukai</td>
+          <td>
+            <input type="checkbox" name="info" value="olahraga"> Olahraga<br>
+            <input type="checkbox" name="info" value="traveling"> Traveling<br>
+            <input type="checkbox" name="info" value="bernyanyi"> Bernyanyi<br>
+            <input type="checkbox" name="info" value="menari"> Menari
+          </td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>
+            <input type="submit" value="Daftar">
+            <input type="reset" value="Reset">
+          </td>
+        </tr>
+      </table>
+    </fieldset>
+
+  </form>
+
+</body>
+</html>
